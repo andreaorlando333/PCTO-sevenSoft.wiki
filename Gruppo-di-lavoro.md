@@ -1,9 +1,9 @@
 ### Componenti del gruppo
 
-**Orlando Andrea** (graphic designer e capogruppo)
+**Andrea Orlando** (graphic designer e capogruppo)
 
-**Bongiovanni Zakaria** (sviluppatore, 1st level designer)
+**Zakaria Bongiovanni** (sviluppatore, 1st level designer)
 
-**Brignone Sebastiano** (sviluppatore, game and 2nd level designer)
+**Sebastiano Brignone** (sviluppatore, game and 2nd level designer)
 
-**Giraudo Federico** (Sound FX designer, level designer). 
+**Federico Giraudo** (Sound FX designer, level designer). 
