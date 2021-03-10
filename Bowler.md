@@ -10,3 +10,10 @@ Inizialmente Bowler doveva essere scritto con **Unity 2D**, ma dopo alcuni test 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/2LoghiSoftware.png)
 
 Il codice sorgente di Bowler è disponibile su GitHub [cliccando su questo link](https://github.com/andreaorlando333/PCTO-sevenSoft/tree/main/Bowler_BETA).
+
+## Ringraziamenti
+* [Istituto Italiano di Tecnologia](https://www.iit.it/)
+* [Associazione Italiana Sclerosi Multipla](https://www.aism.it/)
+* [Università di Genova](https://corsi.unige.it/9273)
+* [Wondertech](http://www.wondertechweb.com/)
+Ringraziamo in particolar modo: Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta.
