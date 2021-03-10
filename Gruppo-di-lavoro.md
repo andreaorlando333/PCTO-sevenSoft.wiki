@@ -2,8 +2,8 @@
 
 **Orlando Andrea** (graphic designer e capogruppo)
 
-**Bongiovanni Zakaria** (level designer)
+**Bongiovanni Zakaria** (sviluppatore, 1st level designer)
 
-**Brignone Sebastiano** (game and level designer)
+**Brignone Sebastiano** (sviluppatore, game and 2nd level designer)
 
 **Giraudo Federico** (Sound FX designer, level designer). 
