@@ -1,1 +1,2 @@
-Welcome to the PCTO-sevenSoft wiki!
+Benvenuti nella wiki di **sevenSoft!**
+
