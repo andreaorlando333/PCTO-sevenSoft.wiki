@@ -16,4 +16,5 @@ Il codice sorgente di Bowler è disponibile su GitHub [cliccando su questo link]
 * [Associazione Italiana Sclerosi Multipla](https://www.aism.it/)
 * [Università di Genova](https://corsi.unige.it/9273)
 * [Wondertech](http://www.wondertechweb.com/)
+
 Ringraziamo in particolar modo: Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta.
