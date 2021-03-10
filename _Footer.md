@@ -1,0 +1,1 @@
+**Guarda anche**: [Come giocare](https://github.com/andreaorlando333/PCTO-sevenSoft/wiki/Come-giocare)
