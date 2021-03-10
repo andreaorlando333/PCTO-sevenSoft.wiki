@@ -1,4 +1,4 @@
-# Componenti del gruppo
+### Componenti del gruppo
 
 **Orlando Andrea** (graphic designer e capogruppo)
 
