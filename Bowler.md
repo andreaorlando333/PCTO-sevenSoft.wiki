@@ -2,6 +2,7 @@
 
 ## Introduzione
 **Bowler** si basa sull'esercizio che riguarda il movimento del busto ("Limiti di stabilità") dell'utente che controlla il cannone con la funzione di distruggere i meteoriti che cadono dal cielo evitando che si schiantino sul muro. Ogni volta che un meteorite tocca il muro del castello, il giocatore perde una vita.  Lo scopo del gioco è realizzare il punteggio più alto, distruggendo il numero massimo di meteoriti prima di esaurire i punti vita. 
+
 Abbiamo tracciato tutto il processo di sviluppo giorno per giorno riportando le attività svolte sul [diario di bordo](https://bit.ly/3b1Tftc).
 
 ## Linguaggi e software utilizzati
