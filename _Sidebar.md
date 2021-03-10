@@ -1,0 +1,1 @@
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/7softLogo.JPEG)
