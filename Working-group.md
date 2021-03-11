@@ -7,3 +7,5 @@
 **Sebastiano Brignone**, 17 y.o. (developer, game and 2nd level designer)
 
 **Federico Giraudo**, 17 y.o. (Sound FX designer, level designer). 
+
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/fotodiGruppo.png)
