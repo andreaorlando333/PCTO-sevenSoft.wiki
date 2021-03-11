@@ -3,7 +3,7 @@
 2. Install [Python 3](https://www.python.org/downloads/) and the additional library [pip](https://pypi.org/project/pip/).
 Add Python to **system PATH**.
 3. Install **OpenCV** via this terminal command: `pip install opencv-python`
-4. Download the **latest release of Bowler** via this link.
+4. Download the **latest release of Bowler** [via this link](https://github.com/andreaorlando333/PCTO-sevenSoft/releases/download/0.8/Bowler_BETA.zip).
 5. Once the file is extracted, make sure you have the following folders:
 
 `Bowler_BETA` folder containing:
