@@ -16,5 +16,5 @@
 ## Background:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/Bowler_BETA/Game/Media/bg.jpg)
 
-## Game Over
+## Game Over:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ScreenGame/GameOver.png)
