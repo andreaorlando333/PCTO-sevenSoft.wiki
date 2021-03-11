@@ -1,5 +1,5 @@
-## Tecnologie utilizzate
-Abbiamo lavorato al codice per realizzare in modo accurato il riconoscimento facciale tramite **OpenCV**, avvalendoci di **Python 3** per la scrittura del codice.
+## Technologies used
+We worked on the code to accurately implement facial recognition using **OpenCV**, making use of **Python 3** to write the code.
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/openCvLogo.png)
 
