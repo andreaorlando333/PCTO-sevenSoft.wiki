@@ -10,6 +10,9 @@
 ## Game Scene with ErrorCam message
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ScreenGame/ScreenErroreCam.png)
 
+## Game Scene with High Score to beat
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ScreenGame/highScore23.png)
+
 ## Background
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/Bowler_BETA/ProcessingCode/bg.jpg)
 
