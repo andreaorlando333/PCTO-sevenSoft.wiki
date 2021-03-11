@@ -1,7 +1,7 @@
 ## OpenCV - Python
 Abbiamo imparato ad usare openCV e ad integrarlo nel nostro gioco tramite la funzionalità dei socket, utilizzando Python 3 (linguaggio che avevamo già utilizzato). È stato molto interessante scoprire questa nuova tecnologia, molto comoda per utilizzi non solo ludici.
 
-![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/openCvLogo2.jpg)
+![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/openCvLogo3.jpg)
 
 ## Processing (Java)
 Abbiamo anche migliorato notevolmente le nostre skills su Processing, dato che non avevamo mai realizzato questo tipo di videogame con Java.
