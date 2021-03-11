@@ -1,6 +1,6 @@
 ## Get started
-1. Install [Processing 3] (https://processing.org/download/)
-2. Install [Python 3] (https://www.python.org/downloads/) and the additional library [pip] (https://pypi.org/project/pip/).
+1. Install [Processing 3](https://processing.org/download/)
+2. Install [Python 3](https://www.python.org/downloads/) and the additional library [pip](https://pypi.org/project/pip/).
 Add Python to the ** system PATH **.
 3. Install ** OpenCV ** via this terminal command: `pip install opencv-python`
 4. Download the ** latest release of Bowler ** via this link.
