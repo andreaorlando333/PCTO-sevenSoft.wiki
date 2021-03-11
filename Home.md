@@ -1,4 +1,4 @@
-Benvenuti nella wiki di **sevenSoft!** 
+Welcome to the **sevenSoft** wiki!
 
-Per iniziare, seleziona una voce nel **menù "pages" a destra** ➡️
+To start, select an item in the **"pages" menu on the right**  ➡️
 
