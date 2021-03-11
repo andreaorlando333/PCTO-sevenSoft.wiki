@@ -29,7 +29,7 @@ Position yourself at **least 1mt** from the webcam, and make sure your face is c
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/raccomandedDistance.png)
 
-If you see the icon below, there is a problem with your webcam. Make sure the cam is turned on and try to change positions so that your face is visible.
+If you see the icon below, there is a problem with your webcam. Make sure the cam is turned on and try to change positions so that your face is visible. The icon disappears if your face is found again by the software.
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/erroreWebcam.png)
 
