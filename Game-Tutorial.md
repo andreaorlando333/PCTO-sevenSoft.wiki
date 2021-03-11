@@ -1,9 +1,9 @@
 ## Get started
 1. Install [Processing 3](https://processing.org/download/)
 2. Install [Python 3](https://www.python.org/downloads/) and the additional library [pip](https://pypi.org/project/pip/).
-Add Python to the ** system PATH **.
-3. Install ** OpenCV ** via this terminal command: `pip install opencv-python`
-4. Download the ** latest release of Bowler ** via this link.
+Add Python to the **system PATH**.
+3. Install **OpenCV** via this terminal command: `pip install opencv-python`
+4. Download the **latest release of Bowler** via this link.
 5. Once the file is extracted, make sure you have the following folders:
 
 `Bowler_BETA` folder containing:
@@ -11,8 +11,8 @@ Add Python to the ** system PATH **.
 `Start.bat` file,` Game` folder and `openCV` folder.
 
 6. Run the `start.bat` file
-7. Wait for ** Processing ** and ** Python / OpenCv ** to load.
-8. Once the webcam window appears, click the ** Play ** button in Processing.
+7. Wait for **Processing** and **Python / OpenCv** to load.
+8. Once the webcam window appears, click the **Play** button in Processing.
 
 
 ## How to play
