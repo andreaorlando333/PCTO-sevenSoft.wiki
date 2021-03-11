@@ -35,5 +35,5 @@ If you see the icon below, there is a problem with your webcam. Make sure the ca
 
 ## In case of errors
 * Check that the webcam is turned on with the preview window;
-* Make sure your face is visible
-* Try restarting the game
+* Make sure your face is visible;
+* Try restarting the game.
