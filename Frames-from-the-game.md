@@ -1,19 +1,19 @@
-## Start Menu
+## Start Menu:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/Bowler_BETA/ProcessingCode/menu.jpg)
 
-## Tutorial 
+## Tutorial: 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/Bowler_BETA/ProcessingCode/tutorial.jpg)
 
-## Game Scene
+## Game Scene:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ScreenGame/sreenGioco.png)
 
-## Game Scene with ErrorCam message
+## Game Scene with ErrorCam message:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ScreenGame/ScreenErroreCam.png)
 
-## Game Scene with High Score to beat
+## Game Scene with High Score to beat:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ScreenGame/highScore24.png)
 
-## Background
+## Background:
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/Bowler_BETA/ProcessingCode/bg.jpg)
 
 ## Game Over
