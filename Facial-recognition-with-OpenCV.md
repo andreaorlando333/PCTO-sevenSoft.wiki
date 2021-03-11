@@ -4,8 +4,7 @@ We worked on the code to accurately implement facial recognition using **OpenCV*
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/openCvLogo.png)
 
 ## Funzionamento
-Il programma in Python restituisce in output le coordinate **X** e **Y** in un *socket della memoria interna*. Le coordinate vengono poi lette da Processing in maniera tale da poterle utilizzare per il movimento del cannone. 
-**Zakaria Bongiovanni** ha curato questo aspetto occupandosi della coordinazione.
+The Python program outputs **X** and **Y** coordinates to a *socket in internal memory*. The coordinates are then read by Processing so that they can be used for the movement of the cannon. **Zakaria Bongiovanni** took care of this aspect by taking care of the coordination.
 
-## Dimostrazione
+## Demonstration
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/ezgif-7-3b37485d767c.gif)
