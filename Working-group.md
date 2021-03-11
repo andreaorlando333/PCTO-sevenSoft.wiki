@@ -1,0 +1,9 @@
+### Group members
+
+**Andrea Orlando**, 18 y.o. (graphic designer and team leader)
+
+**Zakaria Bongiovanni**, 18 y.o. (developer, 1st level designer)
+
+**Sebastiano Brignone**, 17 y.o. (developer, game and 2nd level designer)
+
+**Federico Giraudo**, 17 y.o. (Sound FX designer, level designer). 
