@@ -1,6 +1,11 @@
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/Bowler_logo.png)
 
-## Introduzione
+## Intro
+
+**Bowler** is based on the exercise involving the movement of the torso ("Stability Limits") of the user controlling the cannon with the function of destroying meteorites falling from the sky while preventing them from crashing into the wall. Each time a meteorite touches the castle wall, the player loses one life. The goal of the game is to achieve the highest score by destroying the maximum number of meteorites before running out of life points.
+
+We have tracked the whole development process day by day by reporting the activities carried out in the [logbook](https://bit.ly/3b1Tftc).
+
 **Bowler** si basa sull'esercizio che riguarda il movimento del busto ("Limiti di stabilità") dell'utente che controlla il cannone con la funzione di distruggere i meteoriti che cadono dal cielo evitando che si schiantino sul muro. Ogni volta che un meteorite tocca il muro del castello, il giocatore perde una vita.  Lo scopo del gioco è realizzare il punteggio più alto, distruggendo il numero massimo di meteoriti prima di esaurire i punti vita. 
 
 Abbiamo tracciato tutto il processo di sviluppo giorno per giorno riportando le attività svolte sul [diario di bordo](https://bit.ly/3b1Tftc).
