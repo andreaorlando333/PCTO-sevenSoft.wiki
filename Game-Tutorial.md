@@ -11,7 +11,7 @@ Cartella `Bowler_BETA` contenente:
 File `start.bat`, Cartella `Game` e Cartella `openCV`.
 
 6. Eseguire il file `start.bat`
-7. Attendere il caricamento di **Processing** e di *Python / OpenCv**.
+7. Attendere il caricamento di **Processing** e di **Python / OpenCv**.
 8. Una volta comparsa la finestra della webcam, cliccare sul tasto **Play** in Processing.
 
 
