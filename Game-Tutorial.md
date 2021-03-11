@@ -10,7 +10,7 @@ Add Python to **system PATH**.
 
 `Start.bat` file, `Game` folder and `openCV` folder.
 
-6. Run the `start.bat` file
+6. Run the `Start.bat` file
 7. Wait for **Processing** and **Python / OpenCv** to load.
 8. Once the webcam window appears, click the **Play** button in Processing.
 
