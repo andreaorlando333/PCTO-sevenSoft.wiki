@@ -8,7 +8,7 @@ Add Python to **system PATH**.
 
 `Bowler_BETA` folder containing:
 
-`Start.bat` file,` Game` folder and `openCV` folder.
+`Start.bat` file,`Game` folder and `openCV` folder.
 
 6. Run the `start.bat` file
 7. Wait for **Processing** and **Python / OpenCv** to load.
