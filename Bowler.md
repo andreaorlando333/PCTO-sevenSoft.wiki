@@ -18,4 +18,4 @@ Bowler's source code is available on GitHub by [clicking this link](https://gith
 * [Università di Genova](https://corsi.unige.it/9273)
 * [Wondertech](http://www.wondertechweb.com/)
 
-*We especially thank: Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta. We also thank Professor Lerda and Professor Conradi for the availability in the consultings.*
+*We especially thank: Giacinto Barresi, Carlo Canali, Giuseppe Gioco, Ivan Carmosino, Jessica Podda, Riccardo Berta. We also thank Mr. Lerda and Mr. Conradi for the availability in the consultings.*
