@@ -1,6 +1,7 @@
 ## Get started
 1. Installare [Processing 3](https://processing.org/download/)
-2. Scaricare [Python 3](https://www.python.org/downloads/) e la libreria aggiuntiva [pip](https://pypi.org/project/pip/). Aggiungere Python al **PATH di sistema**.
+2. Installare [Python 3](https://www.python.org/downloads/) e la libreria aggiuntiva [pip](https://pypi.org/project/pip/). 
+Aggiungere Python al **PATH di sistema**.
 3. Installare **OpenCV** tramite questo comando da terminale: `pip install opencv-python`
 
 ## How to play
