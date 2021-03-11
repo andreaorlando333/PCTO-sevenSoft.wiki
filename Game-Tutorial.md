@@ -33,7 +33,4 @@ If you see the icon below, there is a problem with your webcam. Make sure the ca
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/erroreWebcam.png)
 
-## In case of errors
-* Check that the webcam is turned on with the preview window;
-* Make sure your face is visible;
-* Try restarting the game.
+In case of errors, **try restarting the game**.
