@@ -14,6 +14,8 @@ Add Python to **system PATH**.
 7. Wait for **Processing** and **Python / OpenCv** to load.
 8. Once the webcam window appears, click the **Play** button in Processing.
 
+**Important:** the game **doesn't work** if the openCV software has not been started!
+
 
 ## How to play
 Use your body to move the cannon and hit the meteorites before they hit the castle! 
