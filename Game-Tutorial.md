@@ -1,3 +1,6 @@
+## Get started
+- rondo -
+
 ## How to play
 Use your body to move the cannon and hit the meteorites before they hit the castle! 
 
