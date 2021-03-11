@@ -1,0 +1,1 @@
+[Also available in Italian! 🇮🇹 Click here](https://github.com/andreaorlando333/sevenSoft_ITALIAN_WIKI/wiki)
