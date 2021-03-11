@@ -2,6 +2,7 @@
 Use your body to move the cannon and hit the meteorites before they hit the castle! 
 
 You have **3 lifepoints**. Try to get the highest score to win!
+
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/3cuori.png)
 
 ## Recommendations
