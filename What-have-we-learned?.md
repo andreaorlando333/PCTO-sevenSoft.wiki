@@ -1,14 +1,14 @@
 ## OpenCV - Python
-Abbiamo imparato ad usare **openCV** e ad integrarlo nel nostro gioco tramite la funzionalità dei **socket**, utilizzando **Python 3** (linguaggio che avevamo già utilizzato). È stato molto interessante scoprire questa nuova tecnologia, molto comoda per utilizzi non solo ludici.
+We learned to use **openCV** and to integrate it into our game through the **socket** functionality, using **Python 3** (language we had already used). It was very interesting to discover this new technology, very convenient for a lot of different uses, also out of gaming context.
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/openCvLogo3.jpg)
 
 ## Processing (Java)
-Abbiamo anche migliorato notevolmente le nostre skills su **Processing**, dato che non avevamo mai realizzato questo tipo di videogame con Java.
+We also improved our **Processing** skills, as we had never made this type of software with **Java**.
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/processing3Logo.jpg)
 
-## Esperienze lavorative
-Siamo riusciti a perfezionare l'organizzazione del progetto lavorando a gruppi, e abbiamo capito cosa significa sviluppare videogiochi a livello semi-professionale.
+## Work experiences
+We were able to improve the organization of the project by working in groups, and we understood what it means to develop video games at a semi-professional level.
 
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/bozze%20progetto/Textures/gif-Codewriting.gif)
