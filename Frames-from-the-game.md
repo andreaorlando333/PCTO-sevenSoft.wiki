@@ -1,5 +1,3 @@
-*-pagina in costruzione-*
-
 ## Start Menu
 ![](https://github.com/andreaorlando333/PCTO-sevenSoft/blob/main/Bowler_BETA/ProcessingCode/menu.jpg)
 
